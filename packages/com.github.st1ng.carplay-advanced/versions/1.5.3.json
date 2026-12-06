@@ -1,0 +1,14 @@
+{
+  "url": "https://github.com/st1ng/nbtevo-carplay-advanced/releases/download/v1.5.3/com.github.st1ng.carplay-advanced-1.5.3.nbtpkg",
+  "sha256": "9d457ffd7d342c96dcf6326c530bee6cb4feaa0961007fd84fea9264f02f32bd",
+  "released": "2026-12-03",
+  "channel": "prerelease",
+  "notes": [
+    "Menu icon: a gear with a play triangle on the Media/Radio row",
+    "NBTApps package of the turn-by-turn install"
+  ],
+  "source": {
+    "repo": "https://github.com/st1ng/nbtevo-carplay-advanced",
+    "commit": "19a21c8dced60e4b59941b929ad7ccd2d3f02a71"
+  }
+}
