@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/hybriddeck-v0.1.2/com.github.nbtapps.hybriddeck-0.1.2.nbtpkg",
+  "sha256": "0f02e12b02ea75788314e26fea4e6bf0925327a8b93fc88ff1211ecf50f9da92",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: falls back to the MOST bus without the diagnostic gateway"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
