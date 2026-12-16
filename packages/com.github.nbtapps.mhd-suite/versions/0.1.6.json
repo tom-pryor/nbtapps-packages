@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/mhd-suite-v0.1.6/com.github.nbtapps.mhd-suite-0.1.6.nbtpkg",
+  "sha256": "807f08e196712f0e000cbca373e1f4bd66d20f7256a194c501b6e7cdb05fd128",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: the exhaust flap request that the S55 engine takes"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
