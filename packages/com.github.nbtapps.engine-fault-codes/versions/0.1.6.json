@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/engine-fault-codes-v0.1.6/com.github.nbtapps.engine-fault-codes-0.1.6.nbtpkg",
+  "sha256": "9935c5c815fb8528cede7226f86c34cc8793454a3d99b5b1b0a5f7a542b6c921",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: reads the pending and confirmed codes on an engine control unit that refuses the full request"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
