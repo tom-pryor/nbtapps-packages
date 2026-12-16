@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/boostdeck-v0.1.6/com.github.nbtapps.boostdeck-0.1.6.nbtpkg",
+  "sha256": "3d90b4582661cf0a27143981bbdc2eab5d25cd0af0ebdbd0b91c8f7289ad7ab9",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: readings for more types of engine control unit, and intercooler coolant; the gauges are turquoise, and the colour setting is gone"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
