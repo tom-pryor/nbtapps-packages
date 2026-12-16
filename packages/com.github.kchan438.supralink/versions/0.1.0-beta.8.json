@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/kchan438/supralink/releases/download/v0.1.0-beta.8/com.github.kchan438.supralink-0.1.0-beta.8.nbtpkg",
+  "sha256": "256c2192df07dc22e845644f9aca6588c840c7504c7f8f7d3733c2af007b26cc",
+  "released": "2026-12-13",
+  "channel": "prerelease",
+  "notes": ["Fixed MOST polling, improved gauge continuity, swipe navigation and new fuel readings.", "Adds adjustable shift points, G Meter reach area and optional head unit stats."],
+  "source": {
+    "repo": "https://github.com/kchan438/supralink",
+    "commit": "5ab20a782e50be75d120934427c2f088711400f8"
+  }
+}
