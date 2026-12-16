@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/bootmod3-suite-v0.1.6/com.github.nbtapps.bootmod3-suite-0.1.6.nbtpkg",
+  "sha256": "34803b095c6b297d4fa6e9dc7587173253fc9ed910acc64a01b3679d62290b92",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: the exhaust flap request that the S55 engine takes"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
