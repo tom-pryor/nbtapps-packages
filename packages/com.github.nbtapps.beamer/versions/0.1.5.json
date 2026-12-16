@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/beamer-v0.1.5/com.github.nbtapps.beamer-0.1.5.nbtpkg",
+  "sha256": "983a90bbbf7ce440d8b600b7ff34750cd4359c0e8b7a8859229a74c2964ab668",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: runs at up to 8 km/h and no longer checks for Park; can use the MOST bus; a layout for each screen size"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
