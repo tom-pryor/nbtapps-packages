@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/road-jet-v0.1.5/com.github.nbtapps.road-jet-0.1.5.nbtpkg",
+  "sha256": "a007239f3c79abc4e1999ead4e787a5e57ba7f5f9f77adeb050502f2d30c0907",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20, with a layout for each screen size; the pedal is read in three ways, so it works on more engines"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
