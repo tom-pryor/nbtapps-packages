@@ -1,0 +1,14 @@
+{
+  "url": "https://github.com/kchan438/supralink/releases/download/v0.1.0-beta.7/com.github.kchan438.supralink-0.1.0-beta.7.nbtpkg",
+  "sha256": "a7c6ae0615ccccb1df83abebbde72d53153e59b058cf04f8ccb8b0b21016a71e",
+  "released": "2026-12-08",
+  "notes": [
+    "First SupraLink NBTApps prerelease. Five dashboard pages ran stably on a parked NBTevo_T24081I using the Windows installer.",
+    "Known display issues: cylinder-angle bar animation (#38) and shift lights flashing alongside Oil & Cooling notifications (#39)."
+  ],
+  "source": {
+    "repo": "https://github.com/kchan438/supralink",
+    "commit": "52e8009b445a37a24196c4bb69850533e910dcff"
+  },
+  "channel": "prerelease"
+}
