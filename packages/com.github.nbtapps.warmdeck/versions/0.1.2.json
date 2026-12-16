@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/warmdeck-v0.1.2/com.github.nbtapps.warmdeck-0.1.2.nbtpkg",
+  "sha256": "229cef1c11dd21ce3db93802afaebdc55aa4ab6b0e6a0ee27cfa59172b84cd01",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: the transmission temperature can be read over the MOST bus too"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
