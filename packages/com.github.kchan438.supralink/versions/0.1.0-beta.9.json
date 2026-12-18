@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/kchan438/supralink/releases/download/v0.1.0-beta.9/com.github.kchan438.supralink-0.1.0-beta.9.nbtpkg",
+  "sha256": "81bf82e3adb260bc99c172fc9852eaa2b7cf2a36ce635053144c801679ab0831",
+  "released": "2026-12-17",
+  "channel": "prerelease",
+  "notes": ["Ignition groups cylinder readings on MOST and ENET and records confirmed deviations under load.", "Corrected G Meter turn labels, added numeric scales and improved diagnostic gateway sharing."],
+  "source": {
+    "repo": "https://github.com/kchan438/supralink",
+    "commit": "67759071de3d3bd4c0cff397bd82e3b4035236fd"
+  }
+}
