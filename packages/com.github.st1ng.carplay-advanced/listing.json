@@ -1,0 +1,7 @@
+{
+  "summary": "CarPlay turn-by-turn directions on the head-up display and the cluster",
+  "author": "st1ng",
+  "category": "navigation",
+  "description": "Shows the iPhone's CarPlay route guidance (maneuver arrow, street and distance) on the car's head-up display and on the instrument cluster, for the NBT Evo head unit (iDrive 5 and iDrive 6) with a MOST HUDTerminal (F-series) or an Ethernet KOMBI (G-series). It also adds the HUD-only CarPlay Advanced Settings menu in Media/Radio: directions on or off, HUD effects, colour and the car and HUD type.\nThe package runs the project's installer on the head unit (install, update, uninstall), which backs up every file it changes to /var/opt/carplay-advanced-backups first. It adds one line to /bin/start_screen.sh and shadows mm-ipod with a wrapper that preloads a library; the directions load at the next CarPlay connection, the menu after the head unit restarts, and the menu shows only on a car coded for apps (A4A).\nThis is the turn-by-turn install only. Full-screen CarPlay, knob tilts and the touchpad on iDrive 5 patch the HMI and need the installer run from a computer: see the homepage.",
+  "homepage": "https://github.com/st1ng/nbtevo-carplay-advanced"
+}
