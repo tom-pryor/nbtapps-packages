@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/shiftdeck-v0.1.6/com.github.nbtapps.shiftdeck-0.1.6.nbtpkg",
+  "sha256": "e1b62813c84a1550ab74527ef55a29439e2e1eca4cbcfd8c7355b8d045c94f76",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: less work while its page is not shown"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
