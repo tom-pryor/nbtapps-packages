@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/mg-flasher-v0.1.2/com.github.nbtapps.mg-flasher-0.1.2.nbtpkg",
+  "sha256": "46848b4f60e27795374b7953380b91c26256fce4963190daf9633ac0c3de05ec",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
