@@ -1,0 +1,10 @@
+{
+  "url": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto/releases/download/v1.9.134/com.github.sq00ky.android-auto-1.9.134.nbtpkg",
+  "sha256": "7d3238d7ca7259cd8eaf420bfd44aba3d7dd672e8796ffd3329f089b3a8ed84e",
+  "released": "2026-12-27",
+  "notes": ["v1.9.134"],
+  "source": {
+    "repo": "https://github.com/Sq00ky/Supra-iDrive6-Android-Auto",
+    "commit": "c58e6b3ec1820761d35ab684bbda5bc76cbf5a05"
+  }
+}
