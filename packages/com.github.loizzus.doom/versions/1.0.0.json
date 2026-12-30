@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/Loizzus/doom-for-idrive/releases/download/v1.0.0/com.github.loizzus.doom-1.0.0.nbtpkg",
+  "sha256": "bd1187123a80633265d9f793dfb3cffabc77b9e781b2d88f57bc6dfff505cc12",
+  "released": "2026-12-30",
+  "channel": "prerelease",
+  "notes": [
+    "First version."
+  ],
+  "source": {
+    "repo": "https://github.com/Loizzus/doom-for-idrive",
+    "commit": "78e76e88be9130f2847f31498ee338551e3d7120"
+  }
+}
