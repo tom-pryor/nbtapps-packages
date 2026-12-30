@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/launchdeck-v0.1.4/com.github.nbtapps.launchdeck-0.1.4.nbtpkg",
+  "sha256": "af101f4a46136a229e0c9121821efd1056040b39baf014f1f52b36c076431a11",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: less work while its page is not shown"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
