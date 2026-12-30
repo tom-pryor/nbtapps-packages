@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/Loizzus/snake-for-idrive/releases/download/v1.0.0/com.github.loizzus.snake-1.0.0.nbtpkg",
+  "sha256": "d6b2f130a132481522409df5572c06a48aa1817bcbf01046ea613f928d7d6ece",
+  "released": "2026-12-30",
+  "channel": "prerelease",
+  "notes": [
+    "First version."
+  ],
+  "source": {
+    "repo": "https://github.com/Loizzus/snake-for-idrive",
+    "commit": "809fe24b77e0d7fda03a7a49a4dbfc1b2218271a"
+  }
+}
