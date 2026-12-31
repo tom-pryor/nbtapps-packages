@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/NBTApps/ID6_apps_prerelease/releases/download/xdrive-control-v0.1.5/com.github.nbtapps.xdrive-control-0.1.5.nbtpkg",
+  "sha256": "9008853d093bead46cc9a79f69c1887ccb8a43ae210fcd679e982b8bd6ba6658",
+  "released": "2026-12-16",
+  "channel": "prerelease",
+  "notes": ["Upstream v0.7.20: the mode can be read over the MOST bus too, and is shown on DSC 0F2100"],
+  "source": {
+    "repo": "https://github.com/NBTApps/ID6_apps_prerelease",
+    "commit": "77ccde367539a7491a5fff104dee0f2e2c05ce85"
+  }
+}
