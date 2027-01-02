@@ -1,0 +1,7 @@
+{
+  "summary": "An evolving virtual companion for your BMW.",
+  "author": "CarBuddyBmw",
+  "category": "entertainment",
+  "description": "Meet Car Buddy, a virtual companion for BMW NBT Evo (iDrive 6).\n\nDevelop a friendship, unlock accessories, discover an evolving virtual apartment and collect friendship milestones.\n\nBuddy reacts to available vehicle telemetry without changing vehicle settings.\n\nExperimental pre-release. Desktop tests have passed, but native head-unit runtime validation remains pending.",
+  "homepage": "https://github.com/CarBuddyBmw/carbuddy"
+}

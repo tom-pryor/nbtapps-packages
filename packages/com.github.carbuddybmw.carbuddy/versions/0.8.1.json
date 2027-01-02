@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/CarBuddyBmw/carbuddy/releases/download/v0.8.1/com.github.carbuddybmw.carbuddy-0.8.1.nbtpkg",
+  "sha256": "b16fffdce91642c709c4b30307cecb6d7c997dd9e585f14c2ecd9d9291d05e9c",
+  "released": "2027-01-01",
+  "notes": [
+    "Initial experimental Car Buddy release",
+    "Virtual companion and friendship progression",
+    "Persistent memory and unlockable accessories",
+    "Native iDrive navigation",
+    "BMW runtime validation pending"
+  ],
+  "source": {
+    "repo": "https://github.com/CarBuddyBmw/carbuddy",
+    "commit": "aef9cc45bb42338110a4ec16ed0e93805f57d16f"
+  },
+  "channel": "prerelease"
+}
